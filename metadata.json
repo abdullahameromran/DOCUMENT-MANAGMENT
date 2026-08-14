@@ -1,0 +1,6 @@
+{
+  "name": "نظام إدارة الوسائط والمستندات المركزي",
+  "description": "منظومة إلكترونية متكاملة لإدارة المحتوى الإعلامي والمستندات الحكومية وفق الهيكل التنظيمي مع تعليقات دقيقة وصلاحيات محددة وسجل تدقيق لوجستي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
